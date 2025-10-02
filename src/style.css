@@ -1,0 +1,158 @@
+/* Estilos base: escritorio */
+body {
+  background-color: #005923;
+  background-image: url('../src/assets/backgrounds/desktop/bg-desk.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: auto 100%;
+}
+
+/* Rango móvil general: de 376px a 1024px */
+@media only screen and (min-width: 377px) and (max-width: 830px) {
+  body {
+    background-image: url('../src/assets/backgrounds/iPad/bg-iPad.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+  }
+}
+
+/* Rango móvil pequeño: hasta 375px */
+@media only screen and (max-width: 768px) {
+  body {
+    background-image: url('../src/assets/backgrounds/mobile/bg-mobile.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    height: 100vh;
+    width: 100%;
+  }
+}
+
+/* 🎯 Estilos por defecto: escritorio grande (ej. 1920x1080, 1536x864) */
+body.landing {
+  background-color: #005923;
+  background-image: url('../src/assets/backgrounds/landing/background-web.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: auto 100%;
+}
+
+/* 📱 Móvil (360–414px ancho) */
+@media only screen and (max-width: 480px) {
+  body.landing {
+    background-image: url('../src/assets/backgrounds/landing/background-movil.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    height: 100vh;
+    width: 100%;
+  }
+}
+
+/* 📱 Intermedio: móviles grandes y pantallas intermedias (481px - 767px) */
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+  body.landing {
+    background-image: url('../src/assets/backgrounds/landing/background-ipad.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+  }
+}
+
+/* 📲 Tablets (768px - 1024px) - vertical u horizontal */
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  body.landing {
+    background-image: url('../src/assets/backgrounds/landing/background-ipad.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+  }
+}
+
+/* 💻 Escritorio mediano (1366x768, 1536x864) */
+@media only screen and (min-width: 1025px) and (max-width: 1600px) {
+  body.landing {
+    background-image: url('../src/assets/backgrounds/landing/background-web.png');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+  }
+}
+
+/* Variables en colores globales */
+:root {
+  --verde-900: #001B0B;
+  --verde-800: #073112;
+  --verde-700: #136E2F;
+  --verde-600: #0BBC23;
+  --verde-500: #69CD08;
+  --verde-400: #8CFF04;
+}
+
+
+/* --- fonts ---
+    Monte Carlo
+*/
+
+
+@font-face {
+  font-family: 'Gobold';
+  src: url('/src/assets/fonts/Gobold Regular.otf') format('opentype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Gobold';
+  src: url('/src/assets/fonts/Gobold Bold.otf') format('opentype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Gobold';
+  src: url('/src/assets/fonts/Gobold High Bold.otf') format('opentype');
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'Gobold';
+  src: url('/src/assets/fonts/Gobold Light.otf') format('opentype');
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: 'Gobold';
+  src: url('/src/assets/fonts/Gobold Thin.otf') format('opentype');
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: 'Anton';
+  src: url('/src/assets/fonts/Anton.ttf') format('truetype');
+  font-weight: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #888;
+  /* color del scroll */
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
